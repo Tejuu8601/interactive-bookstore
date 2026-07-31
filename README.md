@@ -1,16 +1,89 @@
-# React + Vite
+# 📚 Interactive Bookstore Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+## 📌 Overview
 
-Currently, two official plugins are available:
+Interactive Bookstore is a React-based web application that allows users to browse books, search books, view book details, add books to cart, and complete the checkout process.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+The application provides a smooth online bookstore experience with reusable components, API integration, and global cart state management using React Context API.
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🎯 Objective
 
-## Expanding the Oxlint configuration
+The main objective of this project is to build an interactive bookstore application with:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- Browse books
+- Search books
+- View book details
+- Add books to cart
+- Remove books from cart
+- Place orders through checkout flow
+
+---
+
+## 🛠️ Tech Stack
+
+### Frontend
+- React JS
+- Vite
+- JavaScript (ES6+)
+- HTML5
+- CSS3
+
+### Libraries
+- React Router DOM
+- React Context API
+- Axios
+- React Icons
+- React Loader Spinner
+- RC Slider
+
+### API
+- Open Library API
+
+### Tools
+- Git
+- GitHub
+- VS Code
+
+---
+
+## ✨ Features
+
+### 🏠 Home Page
+- Navigation header
+- Banner section
+- Explore Books button
+- Navigate to book listing page
+
+### 📚 Book List Page
+- Display books dynamically
+- Search books
+- Filter books
+- Book cards with details
+
+### 📖 Book Details Page
+- Book title
+- Book image
+- Book description
+- Book information
+- Add to Cart button
+- Back navigation
+
+### 🛒 Cart Page
+- View cart items
+- Remove books
+- Order summary
+- Checkout option
+
+### 💳 Checkout Page
+- User details form
+- Order summary
+- Place order functionality
+
+### ✅ Order Success Page
+- Order confirmation message
+
+---
+
+## 📂 Project Structure
