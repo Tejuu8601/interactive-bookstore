@@ -1,0 +1,62 @@
+.success-container {
+
+  min-height: 100vh;
+  background: #f5f8fc;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+}
+
+
+.success-card {
+
+  background: white;
+
+  width: 450px;
+
+  padding: 40px;
+
+  text-align: center;
+
+  border-radius: 15px;
+
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+
+}
+
+
+.success-card h1 {
+
+  color: #16a34a;
+
+  font-size: 26px;
+
+}
+
+
+.success-card p {
+
+  color: #555;
+
+}
+
+
+.success-card button {
+
+  margin-top: 20px;
+
+  padding: 12px 25px;
+
+  background: #2563eb;
+
+  color: white;
+
+  border: none;
+
+  border-radius: 25px;
+
+  cursor: pointer;
+
+}

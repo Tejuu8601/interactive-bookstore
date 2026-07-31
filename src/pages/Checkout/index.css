@@ -1,0 +1,47 @@
+.checkout-container input {
+  width: 350px;
+  padding: 10px;
+  margin: 4px auto;
+  display: block;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+
+.checkout-container h1,
+.checkout-container h2,
+.checkout-container p {
+  text-align: center;
+}
+
+
+.checkout-container h1 {
+  color: #1e3a8a;
+  margin-bottom: 20px;
+}
+
+.checkout-container h2 {
+  margin: 10px 0 5px;
+}
+
+
+.checkout-container input {
+  width: 350px;
+  padding: 10px;
+  margin: 8px auto;
+  display: block;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+
+.checkout-container button:last-child {
+  width: 350px;
+  padding: 12px;
+  margin: 15px auto;
+  display: block;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 25px;
+}

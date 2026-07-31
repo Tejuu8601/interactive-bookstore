@@ -1,0 +1,94 @@
+.books-container {
+  padding: 35px;
+  background: #f5f8fc;
+  min-height: 100vh;
+}
+
+
+.books-container h1 {
+  text-align: center;
+  font-size: 36px;
+  color: #1e3a8a;
+  margin-bottom: 30px;
+}
+
+
+/* Search + Filter same line */
+.search-filter-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+
+/* Search box */
+.search-box {
+  width: 450px;
+  position: relative;
+}
+
+
+.search-input {
+  width: 100%;
+  height: 45px;
+
+  padding: 0 45px 0 18px;
+
+  border: 1px solid #ddd;
+  border-radius: 25px;
+
+  font-size: 16px;
+}
+
+
+/* Search icon */
+.search-icon {
+
+  position: absolute;
+
+  right: 18px;
+
+  top: 50%;
+
+  transform: translateY(-50%);
+
+  color: #555;
+
+  font-size: 18px;
+
+}
+
+
+/* Price Filter */
+.filter-select {
+
+  width: 220px;
+
+  height: 45px;
+
+  border-radius: 8px;
+
+  border: 1px solid #ddd;
+
+  padding: 10px;
+
+  font-size: 15px;
+
+}
+
+
+
+/* Books Grid */
+.books-grid {
+
+  display: grid;
+
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+
+  justify-content: center;
+
+  gap: 25px;
+
+}

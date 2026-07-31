@@ -1,34 +1,40 @@
-import {useNavigate} from 'react-router-dom'
-import Header from '../../components/Header'
-import './index.css'
+import { useNavigate } from "react-router-dom";
+import Header from "../../components/Header";
+import "./index.css";
 
 function Home() {
-  const navigate = useNavigate()
-
-  const onClickExploreBooks = () => {
-    navigate('/books')
-  }
+  const navigate = useNavigate();
 
   return (
-    <>
+    <div className="home-container">
       <Header />
 
-      <section className="home-container">
-        <div className="home-content">
+      <div className="hero-section">
+        <div className="hero-content">
           <h1>Discover Your Next Favorite Book</h1>
 
           <p>
-            Browse thousands of books, search your favorites, and build your
-            personal collection with our interactive bookstore.
+            Browse thousands of books, search your favourites,
+            and build your personal collection.
           </p>
 
-          <button type="button" onClick={onClickExploreBooks}>
+          <button
+            className="hero-button"
+            onClick={() => navigate("/books")}
+          >
             Explore Books
           </button>
         </div>
-      </section>
-    </>
-  )
+
+        <div className="hero-image">
+          <img
+            src="https://images.unsplash.com/photo-1512820790803-83ca734da794?w=700"
+            alt="Books"
+          />
+        </div>
+      </div>
+    </div>
+  );
 }
 
-export default Home
+export default Home;

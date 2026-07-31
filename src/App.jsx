@@ -5,6 +5,7 @@ import BookList from './pages/BookList'
 import BookDetails from './pages/BookDetails'
 import Cart from './pages/Cart'
 import Checkout from './pages/Checkout'
+import OrderSuccess from "./pages/OrderSuccess";
 import NotFound from './pages/NotFound'
 
 function App() {
@@ -15,6 +16,7 @@ function App() {
       <Route path="/books/:id" element={<BookDetails />} />
       <Route path="/cart" element={<Cart />} />
       <Route path="/checkout" element={<Checkout />} />
+      <Route path="/order-success" element={<OrderSuccess />} />
       <Route path="*" element={<NotFound />} />
     </Routes>
   )
