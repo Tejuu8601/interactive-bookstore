@@ -87,3 +87,65 @@ The main objective of this project is to build an interactive bookstore applicat
 ---
 
 ## 📂 Project Structure
+
+src
+│
+├── assets
+│ ├── hero.png
+│ ├── react.svg
+│ └── vite.svg
+│
+├── components
+│ ├── BookCard
+│ │ ├── index.jsx
+│ │ └── index.css
+│ │
+│ ├── ErrorMessage
+│ ├── Footer
+│ ├── Header
+│ │ ├── index.jsx
+│ │ └── index.css
+│ │
+│ ├── Loader
+│ └── SearchBar
+│
+├── context
+│ └── CartContext.jsx
+│
+├── pages
+│ ├── Home
+│ │ ├── index.jsx
+│ │ └── index.css
+│ │
+│ ├── BookList
+│ │ ├── index.jsx
+│ │ └── index.css
+│ │
+│ ├── BookDetails
+│ │ ├── index.jsx
+│ │ └── index.css
+│ │
+│ ├── Cart
+│ │ ├── index.jsx
+│ │ └── index.css
+│ │
+│ ├── Checkout
+│ │ ├── index.jsx
+│ │ └── index.css
+│ │
+│ ├── OrderSuccess
+│ │ ├── index.jsx
+│ │ └── index.css
+│ │
+│ └── NotFound
+│ └── index.jsx
+│
+├── services
+│ └── booksApi.js
+│
+├── utils
+│
+├── App.jsx
+├── App.css
+├── index.css
+└── main.jsx
