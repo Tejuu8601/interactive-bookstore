@@ -149,3 +149,26 @@ src
 ├── App.css
 ├── index.css
 └── main.jsx
+
+---
+
+## 🚀 Available Routes
+
+| Page | Route |
+|---|---|
+| Home | `/` |
+| Book List | `/books` |
+| Book Details | `/books/:id` |
+| Cart | `/cart` |
+| Checkout | `/checkout` |
+| Order Success | `/order-success` |
+| Not Found | `/not-found` |
+
+---
+
+## ⚙️ Installation & Setup
+
+Clone the repository:
+
+```bash
+git clone https://github.com/Tejuu8601/interactive-bookstore.git
